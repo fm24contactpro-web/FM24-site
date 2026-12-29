@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="FM24 — approvisionnement de petites voitures d'occasion roulantes dans l'Oise. Carte grise au nom du vendeur, contrôle technique valable, défauts connus annoncés, dossier, facture et contrat.">
+<meta name="description" content="FM24 — approvisionnement de petites voitures d'occasion roulantes dans toute la France. Carte grise au nom du vendeur, contrôle technique valable, défauts connus annoncés, dossier, facture et contrat.">
 <link rel="icon" href="data:,">
-<title>FM24 — Petites voitures d'occasion dans l'Oise</title>
+<title>FM24 — Petites voitures d'occasion dans toute la France</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --black:#0b0b0c; --panel:#141416; --panel2:#1b1b1e; --line:#2a2a2e;
@@ -19,11 +19,11 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--black);color:var(--white);font-family:"Barlow",system-ui,sans-serif;font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body{margin:0;background:var(--black);color:var(--white);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.55;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 img{max-width:100%;display:block}
 a{color:inherit}
 .wrap{width:min(1120px,calc(100% - 40px));margin-inline:auto}
-h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;font-style:italic;line-height:.98;margin:0;text-transform:uppercase;letter-spacing:.01em}
+h1,h2,h3{font-family:"Manrope","Inter",system-ui,sans-serif;font-style:normal;letter-spacing:-.02em;line-height:.98;margin:0;text-transform:uppercase;letter-spacing:.01em}
 h2{font-size:clamp(34px,6vw,54px);font-weight:800}
 h2 .o{color:var(--orange)}
 .lead{color:var(--grey);max-width:640px;margin:14px 0 0;font-size:18px}
@@ -34,9 +34,9 @@ section{padding:72px 0}
 /* Nav */
 header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;font-style:italic;font-weight:800;font-size:34px;letter-spacing:.02em;line-height:1}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Manrope","Inter",system-ui,sans-serif;font-style:normal;letter-spacing:-.02em;font-weight:800;font-size:34px;letter-spacing:.02em;line-height:1}
 .logo b{color:var(--orange);font-weight:800}
-.logo small{display:block;font-family:"Barlow",sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.22em;color:var(--grey2);text-transform:uppercase;margin-top:2px}
+.logo small{display:block;font-family:"Inter",sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.22em;color:var(--grey2);text-transform:uppercase;margin-top:2px}
 .navlinks{display:flex;gap:4px;align-items:center}
 .navlinks a{text-decoration:none;color:var(--grey);font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
 .navlinks a:hover{color:var(--white);background:var(--panel2)}
@@ -54,7 +54,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.92);backdrop-f
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:44px;align-items:center}
 .hero-grid>*{min-width:0}
 .hero h1{font-size:clamp(46px,6vw,76px);font-weight:800;overflow-wrap:normal;word-break:normal;hyphens:none}
-.hero h1 .o{color:var(--orange);font-family:"Caveat",cursive;font-style:normal;text-transform:none;font-size:1.28em;line-height:.8;display:inline-block;padding-right:.08em}
+.hero h1 .o{color:var(--orange)}
 .hero p.sub{color:var(--grey);font-size:19px;max-width:540px;margin:20px 0 28px}
 .hero p.sub strong{color:var(--white)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px}
@@ -70,14 +70,14 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,11,12,.92);backdrop-f
 /* Steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
 .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px;position:relative}
-.step .num{font-family:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;font-size:64px;font-weight:800;color:transparent;-webkit-text-stroke:2px var(--orange);line-height:1}
+.step .num{font-family:"Manrope","Inter",system-ui,sans-serif;font-size:64px;font-weight:800;color:transparent;-webkit-text-stroke:2px var(--orange);line-height:1}
 .step h3{font-size:27px;margin:16px 0 8px}
 .step p{color:var(--grey);margin:0;font-size:16px}
 
 /* Catalogue */
 .cat{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .empty{margin-top:40px;border:1.5px dashed #3d3d42;border-radius:var(--radius);padding:44px 28px;text-align:center;background:var(--black)}
-.empty .big{font-family:"Barlow Condensed","Arial Narrow","Liberation Sans Narrow",sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;text-transform:uppercase;line-height:1}
+.empty .big{font-family:"Manrope","Inter",system-ui,sans-serif;font-size:clamp(30px,5vw,44px);font-weight:800;text-transform:uppercase;line-height:1}
 .empty .big .o{color:var(--orange)}
 .empty p{color:var(--grey);max-width:520px;margin:14px auto 24px}
 
@@ -168,7 +168,7 @@ details p strong{color:var(--white)}
 
 <header>
   <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="FM24 — accueil"><span>FM<b>24</b><small>Oise</small></span></a>
+    <a class="logo" href="#top" aria-label="FM24 — accueil"><span>FM<b>24</b><small>France entière</small></span></a>
     <nav class="navlinks" aria-label="Navigation principale">
       <a href="#catalogue">Voitures</a>
       <a href="#vendre">Vendre ma voiture</a>
@@ -186,9 +186,9 @@ details p strong{color:var(--white)}
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow">FM24 · Oise</span>
+          <span class="eyebrow">FM24 · France entière</span>
           <h1>Petites voitures <span class="o">roulantes</span></h1>
-          <p class="sub">FM24 rachète, remet en état et revend de <strong>petites voitures d'occasion</strong> dans <strong>l'Oise</strong>, papiers en règle et défauts annoncés. Vous vendez la vôtre, ou vous en cherchez une ?</p>
+          <p class="sub">FM24 rachète, remet en état et revend de <strong>petites voitures d'occasion</strong> dans <strong>toute la France</strong>, papiers en règle et défauts annoncés. Vous vendez la vôtre, ou vous en cherchez une ?</p>
           <div class="cta-row">
             <a class="btn" href="#vendre">Je vends ma voiture</a>
             <a class="btn ghost" href="#catalogue">Voir les voitures</a>
@@ -274,7 +274,7 @@ details p strong{color:var(--white)}
     <div class="wrap">
       <span class="eyebrow">L'activité</span>
       <h2>On rachète. On remet en état. <span class="o">On revend.</span></h2>
-      <p class="lead">Un circuit court et local : des petites voitures accessibles pour les trajets du quotidien dans l'Oise, avec un dossier complet pour chaque véhicule.</p>
+      <p class="lead">Un circuit court et direct : des petites voitures accessibles pour les trajets du quotidien dans toute la France, avec un dossier complet pour chaque véhicule.</p>
       <div class="steps">
         <article class="step">
           <div class="num" aria-hidden="true">01</div>
@@ -303,11 +303,11 @@ details p strong{color:var(--white)}
       <div class="two">
         <article class="panel">
           <h3>Garages, marchands, <span class="o">concessions</span></h3>
-          <p>Vous avez des reprises de petites voitures roulantes qui ne rentrent pas dans votre parc ? FM24 peut les racheter rapidement, dans l'Oise et alentours.</p>
+          <p>Vous avez des reprises de petites voitures roulantes qui ne rentrent pas dans votre parc ? FM24 peut les racheter rapidement, dans toute la France.</p>
           <ul>
             <li><strong>Reprises roulantes</strong> avec carte grise et contrôle technique valable</li>
             <li><strong>Réponse rapide</strong> sur photo et description du véhicule</li>
-            <li><strong>Enlèvement organisé</strong> dans l'Oise</li>
+            <li><strong>Enlèvement organisé</strong> dans toute la France</li>
           </ul>
           <a class="btn small" href="mailto:contact@fm24.fr?subject=FM24%20%E2%80%94%20Partenariat%20reprises%20de%20v%C3%A9hicules&body=Bonjour%20FM24%2C%0A%0ANous%20sommes%20un%20garage%20%2F%20marchand%20%2F%20concession%20%C3%A0%20%3A%20%0AEt%20nous%20avons%20des%20reprises%20%C3%A0%20proposer.%0A%0APouvons-nous%20en%20discuter%20%3F">Proposer des reprises</a>
         </article>
@@ -330,7 +330,7 @@ details p strong{color:var(--white)}
       <div class="contact">
         <div>
           <h2>Une voiture à vendre ? Une voiture à trouver ?</h2>
-          <p>Le plus simple : WhatsApp. Réponse dès que possible, dans l'Oise.</p>
+          <p>Le plus simple : WhatsApp. Réponse dès que possible, partout en France.</p>
           <p><strong>Samedi : sur RDV uniquement · Dimanche : fermé</strong></p>
         </div>
         <div class="actions">
@@ -348,7 +348,7 @@ details p strong{color:var(--white)}
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="logo" href="#top" aria-label="FM24 — retour en haut"><span>FM<b>24</b><small>Oise</small></span></a>
+      <a class="logo" href="#top" aria-label="FM24 — retour en haut"><span>FM<b>24</b><small>France entière</small></span></a>
       <nav aria-label="Liens de bas de page">
         <a href="#catalogue">Voitures</a> ·
         <a href="#vendre">Vendre ma voiture</a> ·
@@ -357,12 +357,12 @@ details p strong{color:var(--white)}
         <a href="https://www.instagram.com/fm24fr/" target="_blank" rel="noopener">Instagram @fm24fr</a> ·
         <a href="https://www.linkedin.com/company/fm24-approvisionnement/" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
-      <span>fm24.fr — approvisionnement de véhicules d'occasion dans l'Oise.</span>
+      <span>fm24.fr — approvisionnement de véhicules d'occasion dans toute la France.</span>
     </div>
 
     <details>
       <summary>Mentions légales</summary>
-      <p><strong>Éditeur du site :</strong> FM24 — approvisionnement de véhicules d'occasion dans l'Oise. Contact : <a href="https://wa.me/33745410643" target="_blank" rel="noopener">WhatsApp +33 7 45 41 06 43</a> · <a href="mailto:contact@fm24.fr">contact@fm24.fr</a> · <a href="https://www.instagram.com/fm24fr/" target="_blank" rel="noopener">Instagram @fm24fr</a>.</p>
+      <p><strong>Éditeur du site :</strong> FM24 — approvisionnement de véhicules d'occasion dans toute la France. Contact : <a href="https://wa.me/33745410643" target="_blank" rel="noopener">WhatsApp +33 7 45 41 06 43</a> · <a href="mailto:contact@fm24.fr">contact@fm24.fr</a> · <a href="https://www.instagram.com/fm24fr/" target="_blank" rel="noopener">Instagram @fm24fr</a>.</p>
       <p><strong>Immatriculation :</strong> numéro SIREN à compléter dès réception de la synthèse d'immatriculation définitive.</p>
       <p><strong>Hébergement :</strong> Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — vercel.com.</p>
       <p><strong>Médiation de la consommation :</strong> médiateur à compléter avant l'ouverture des ventes au public, conformément aux articles L.612-1 et suivants du Code de la consommation.</p>
